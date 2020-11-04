@@ -1,0 +1,108 @@
+<h2>Command Flags</h2>
+
+
+<b>Recursive Search &nbsp; (-f &nbsp; --recursive)</b>
+\
+Changes the scope of the command from "top level directory only" to "top level directory <b>and all sub-directories</b>"
+
+
+
+<b>Target Directory &nbsp; (-d &nbsp; --directory=)</b>
+\
+Sets the root directory for the command. Take directory as a parameter (Encapsulate in single-quotes '' or double-quotes "")
+\
+<i>ex. &nbsp;&nbsp; -d 'C:\Users' &nbsp; or &nbsp; --directory='C:\Users'</i>
+
+
+
+<b>Context Characters &nbsp; (-c &nbsp; --context=)</b>
+\
+Sets the number of surrounding characters to be returned with each query result. Takes an integer as a parameter
+\
+<i>ex. &nbsp;&nbsp; -c 50 &nbsp; or &nbsp; --context=50</i>
+
+
+
+<b>Ignore Line Breaks &nbsp; (-b &nbsp; --ignore-breaks)</b>
+\
+Ignores new line characters (\r\n) in queried files 
+
+
+
+<b>Ignore Case &nbsp; (-i &nbsp; --ignore-case)</b>
+\
+Ignores character-case mistmatches between the users' search term and queried file content
+
+
+
+<b>Target File &nbsp; (-f &nbsp; --file=)</b>
+\
+Sets the scope of the query to a single file. Takes filepath as a parameter (Encapsulate in single-quotes '' or double-quotes "")
+\
+<i>ex. &nbsp;&nbsp; -f 'MyFile.txt' &nbsp; or &nbsp; --file='MyFile.txt'</i>
+
+
+
+<b>Plain Text Search &nbsp; (-F &nbsp; --fixed-strings)</b>
+\
+Configures the query to interpret the users' search term literally 
+\
+<i>ex. How is Hannah? <b>matches</b> How is Hannah?</i>
+\
+<i>ex. How is Hannah? <b>does not match</b> How is Hanna</i>
+
+
+
+<b>Regular Expression Search &nbsp; (-G &nbsp; --basic-regexp)</b>
+\
+Configures the query to interpret the users' search term as a regular expression (WindowsGrep default search style)
+\
+<i>ex. How is Hannah? <b>matches</b> How is Hannah</i>
+\
+<i>ex. How is Hannah? <b>matches</b> How is Hanna</i>
+
+
+
+<b>Filter on FileType(s) &nbsp; (-t &nbsp; --filetype-inclusion=)</b>
+\
+Restricts scope of files in query to those whose extension matches one of the provided extensions. Takes comma or semi-colon delimited list as a parameter
+\
+<i>ex. &nbsp;&nbsp; -t .cs;.txt &nbsp; or &nbsp; --filetype--inclusion=.cs;.txt</i>
+
+
+
+<b>Filter out FileType(s) &nbsp; (-t &nbsp; --filetype-inclusion=)</b>
+\
+Restricts scope of files in query to those whose extension does not matche any of the provided extensions. Takes comma or semi-colon delimited list as a parameter
+\
+<i>ex. &nbsp;&nbsp; -T .jpg;.resx &nbsp; or &nbsp; --filetype--exclusion=.jpg;.resx</i>
+
+
+
+<b>Filenames Only &nbsp; (-i &nbsp; --ignore-case)</b>
+\
+Modifies query to match against files names rather than file content
+
+
+
+<b>Replace Text &nbsp; (-R &nbsp; --replace=)</b>
+\
+Permanently replaces matched text in returned files with supplied text. Takes string as a parameter (Encapsulate in single-quotes '' or double-quotes "")
+\
+<i>ex. &nbsp;&nbsp; -R 'Hello there' &nbsp; or &nbsp; --replace='Hello there'</i>
+
+
+
+<b>Delete Files &nbsp; (-D &nbsp; --delete)</b>
+\
+Deletes all files returned in query 
+
+
+
+<b>Write Output to File &nbsp; (-w &nbsp; --write=)</b>
+\
+Write query results to an external file. Space delimited by default. Formats as comma-separated when saved with .csv extension. Takes filepath as a parameter (Encapsulate in single-quotes '' or double-quotes "")
+\
+<i>ex. &nbsp;&nbsp; -w 'MyGrepResuls.txt' &nbsp; or &nbsp; --write='MyGrepResuls.txt'</i>
+\
+<i>ex. &nbsp;&nbsp; -w 'MyGrepResuls.csv' &nbsp; or &nbsp; --write='MyGrepResuls.csv'</i>
