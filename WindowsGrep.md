@@ -1,3 +1,0 @@
-# WindowsGrep
-> ## References
-> > ### Command Flags
