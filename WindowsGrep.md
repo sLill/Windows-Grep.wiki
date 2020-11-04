@@ -1,3 +1,3 @@
 # WindowsGrep
 > ## References
-> > ### Command Flags
+> > ### [Command Flags](https://github.com/sLill/Windows-BudgetGrep/wiki/WindowsGrep.CommandFlags)
