@@ -105,15 +105,15 @@ Filters out matched files whose managed disk size is greater than or equal to th
 
 
 
-<b>Replace Text &nbsp; (-R &nbsp; --replace=)</b>
+<b>Replace Text &nbsp; (-RX &nbsp; --replace=)</b>
 \
 Permanently replaces matched text in returned files with supplied text. Takes string as a parameter (Encapsulate in single-quotes '' or double-quotes "")
 \
-<i>ex. &nbsp;&nbsp; -R 'Hello there' &nbsp; or &nbsp; --replace='Hello there'</i>
+<i>ex. &nbsp;&nbsp; -RX 'Hello there' &nbsp; or &nbsp; --replace='Hello there'</i>
 
 
 
-<b>Delete Files &nbsp; (-D &nbsp; --delete)</b>
+<b>Delete Files &nbsp; (-DX &nbsp; --delete)</b>
 \
 Deletes all files returned in query 
 
