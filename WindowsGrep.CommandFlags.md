@@ -22,6 +22,10 @@ Sets the number of surrounding characters to be returned with each query result.
 <i>ex. &nbsp;&nbsp; -c 50 &nbsp; or &nbsp; --context=50</i>
 
 
+<b>Limit n Results &nbsp; (-n &nbsp; --results=)</b>
+\
+Limits the number of results returned. Takes an integer as a parameter
+
 
 <b>Ignore Line Breaks &nbsp; (-b &nbsp; --ignore-breaks)</b>
 \
