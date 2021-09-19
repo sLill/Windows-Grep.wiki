@@ -91,7 +91,7 @@ Modifies query to match against files names rather than file content
 
 <b>FileSize Minimum &nbsp; (-z &nbsp; --filesize-minimum=)</b>
 \
-Filters out matched files whose managed disk size is less than or equal to the specified size (kilobytes by default). Takes an integer as a parameter (Optional: append kb/mb/gb/tb to changed the parameter size type). This is the same size shown in Windows Explorer and within file properties
+Filters out matched files whose managed disk size is less than or equal to the specified size (kilobytes by default). Takes an integer as a parameter (Optional: append kb/mb/gb/tb to change the parameter size type). This is the same size shown in Windows Explorer and within file properties
 \
 <i>ex. &nbsp;&nbsp; -z 1000 &nbsp; or &nbsp; --filesize-minimum=1000</i>
 \
@@ -101,7 +101,7 @@ Filters out matched files whose managed disk size is less than or equal to the s
 
 <b>FileSize Maximum&nbsp; (-Z &nbsp; --filesize-maximum=)</b>
 \
-Filters out matched files whose managed disk size is greater than or equal to the specified size (kilobytes by default). Takes an integer as a parameter (Optional: append kb/mb/gb/tb to changed the parameter size type). This is the same size shown in Windows Explorer and within file properties
+Filters out matched files whose managed disk size is greater than or equal to the specified size (kilobytes by default). Takes an integer as a parameter (Optional: append kb/mb/gb/tb to change the parameter size type). This is the same size shown in Windows Explorer and within file properties
 \
 <i>ex. &nbsp;&nbsp; -Z 1000 &nbsp; or &nbsp; --filesize-maximum=1000</i>
 \
