@@ -67,19 +67,35 @@ Configures the query to interpret the users' search term as a regular expression
 
 
 
-<b>Filter on FileType(s) &nbsp; (-t &nbsp; --filetype-inclusion=)</b>
+<b>Filter on FileType(s) &nbsp; (-t &nbsp; --filetype-filter=)</b>
 \
 Restricts scope of files in query to those whose extension matches one of the provided extensions. Takes comma or semi-colon delimited list as a parameter
 \
-<i>ex. &nbsp;&nbsp; -t .cs;.txt &nbsp; or &nbsp; --filetype--inclusion=.cs;.txt</i>
+<i>ex. &nbsp;&nbsp; -t .cs;.txt &nbsp; or &nbsp; --filetype-filter=.cs;.txt</i>
 
 
 
-<b>Filter out FileType(s) &nbsp; (-t &nbsp; --filetype-inclusion=)</b>
+<b>Filter out FileType(s) &nbsp; (-T &nbsp; --filetype-exclude-filter=)</b>
 \
-Restricts scope of files in query to those whose extension does not matche any of the provided extensions. Takes comma or semi-colon delimited list as a parameter
+Restricts scope of files in query to those whose extension does not match any of the provided extensions. Takes comma or semi-colon delimited list as a parameter
 \
-<i>ex. &nbsp;&nbsp; -T .jpg;.resx &nbsp; or &nbsp; --filetype--exclusion=.jpg;.resx</i>
+<i>ex. &nbsp;&nbsp; -T .jpg;.resx &nbsp; or &nbsp; --filetype-exclude-filter=.jpg;.resx</i>
+
+
+
+<b>Filter Filepaths by Expression [Inclusive] &nbsp; (-p &nbsp; --path-filter=)</b>
+\
+Restricts scope of files in query to those whose filepath matches one of the user provided expressions (Regular Expressions)
+\
+<i>ex. &nbsp;&nbsp; -p bin\\Release*;bin\\Debug\\* &nbsp; or &nbsp; --path-filter=bin\\Release*;bin\\Debug\\*</i>
+
+
+
+<b>Filter Filepaths by Expression [Exclusive] &nbsp; (-P &nbsp; --path-exclude-filter=)</b>
+\
+Restricts scope of files in query to those whose filepath does not match any of the user provided expressions (Regular Expressions)
+\
+<i>ex. &nbsp;&nbsp; -P obj;bin\\Debug &nbsp; or &nbsp; --path-exclude-filter=obj;bin\\Debug</i>
 
 
 
