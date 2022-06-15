@@ -27,6 +27,11 @@ Sets the number of surrounding characters to be returned with each query result.
 Limits the number of results returned. Takes an integer as a parameter
 
 
+<b>Suppress Output &nbsp; (-s &nbsp; --suppress)</b>
+\
+Suppresses console output. Improves search time significantly for queries with large numbers of results
+
+
 <b>Ignore Line Breaks &nbsp; (-b &nbsp; --ignore-breaks)</b>
 \
 Ignores new line characters (\r\n) in queried files 
