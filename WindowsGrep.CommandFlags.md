@@ -154,8 +154,8 @@ Write query results to an external file. Space delimited by default. Formats as 
 
 
 
-<b>Match against file hashes &nbsp; (--filehashes=)</b>
+<b>Match against file hashes &nbsp; (--hash=)</b>
 \
 Matches files based on their hash. Takes a hash algorithm type as a parameter (0=SH256, 1=MD5).
 \
-<i>ex. &nbsp;&nbsp; --filehashes=0 2CE660A74CF0F08B9D1B76AB7F74CDAA65F458FB78AD95CBC16045AA2D7BC01E</i>
+<i>ex. &nbsp;&nbsp; --hash=0 2CE660A74CF0F08B9D1B76AB7F74CDAA65F458FB78AD95CBC16045AA2D7BC01E</i>
